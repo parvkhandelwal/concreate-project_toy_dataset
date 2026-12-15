@@ -30,4 +30,4 @@ Synthetic pipeline and Streamlit demonstration for the project proposal.
 
 ## App URL 
 
-http://192.168.1.45:8501/
+https://concreate-projecttoydataset-lyznw73vrltrzgicmxz8d4.streamlit.app/
